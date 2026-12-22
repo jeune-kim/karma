@@ -1,5 +1,5 @@
 /* Karma PWA — offline service worker. Relative paths keep it working under /karma/. */
-const CACHE = 'karma-pwa-v1';
+const CACHE = 'karma-pwa-v2';
 const CORE = [
   './',
   './index.html',

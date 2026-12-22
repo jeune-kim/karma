@@ -359,6 +359,16 @@
     opacity: 1;
   }
   .field textarea::placeholder { font-size: clamp(21px, 3vw, 25px); line-height: 1.35; }
+  /* en / ja / zh: a touch smaller placeholder/type so the example hints fit comfortably at 390px */
+  html[lang="en"] .field input::placeholder { font-size: 22px; }
+  html[lang="ja"] .field input[type="text"],
+  html[lang="zh"] .field input[type="text"] { font-size: 22px; }
+  html[lang="ja"] .field input::placeholder,
+  html[lang="zh"] .field input::placeholder { font-size: 20px; }
+  html[lang="ja"] .field textarea,
+  html[lang="zh"] .field textarea { font-size: 23px; }
+  html[lang="ja"] .field textarea::placeholder,
+  html[lang="zh"] .field textarea::placeholder { font-size: 19px; }
   .slip-foot {
     position: relative;
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
@@ -1568,7 +1578,7 @@
           "slipTag": "RELEASE SLIP",
           "whoLabel": "Who",
           "whoOpt": "Optional",
-          "whoPh": "e.g. Mr. Kim, or just their initials",
+          "whoPh": "e.g. John Doe, or just their initials",
           "behaviorLabel": "The attitude · words · behavior to peel off",
           "behaviorPh": "e.g. “Taking the credit and dumping the blame”, “That sarcastic tone”",
           "slipFoot": "Not the person — just the behavior. This slip vanishes when the ritual ends.",
@@ -1696,7 +1706,7 @@
           "countLabel": "手放した数",
           "countAria": "手放した回数",
           "libraryBtn": "記録庫",
-          "lede": "人ごとではなく、<span class=\"hl\">今の自分を怒らせた態度・言葉・行動</span>だけを剥がして手放す。",
+          "lede": "その人すべてではなく、<span class=\"hl\">今の自分を怒らせた態度・言葉・行動</span>だけを剥がして手放す。",
           "slipAria": "剥がすものを書く",
           "slipTag": "手放し票",
           "whoLabel": "誰",
