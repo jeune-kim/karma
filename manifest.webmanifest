@@ -1,0 +1,27 @@
+{
+  "name": "Karma",
+  "short_name": "Karma",
+  "description": "싫은 감정은 상대에게 던지지 말고, 리추얼로 떼어내 태워 버리는 감정 해소 앱",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0c12",
+  "theme_color": "#0d0b0e",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
